@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Naineni Hasini – Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5fc;--bg2:#ffffff;--ink:#141a2e;--mute:#566082;--line:#dbe1f0;--v:#5b3df0;--c:#0a8f9e;--a:#c77a0a;--glow:rgba(91,61,240,.14);--glow2:rgba(10,143,158,.12);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0f1e;--bg2:#121a30;--ink:#e8ecf6;--mute:#9aa6c4;--line:#243050;--v:#9b82ff;--c:#35d0e0;--a:#ffb454;--glow:rgba(139,108,255,.22);--glow2:rgba(53,208,224,.14)}}
+:root[data-theme="dark"]{--bg:#0a0f1e;--bg2:#121a30;--ink:#e8ecf6;--mute:#9aa6c4;--line:#243050;--v:#9b82ff;--c:#35d0e0;--a:#ffb454;--glow:rgba(139,108,255,.22);--glow2:rgba(53,208,224,.14)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:5rem;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.02rem/1.65 "DM Sans",system-ui,sans-serif;
+background-image:radial-gradient(60rem 40rem at 85% -5%,var(--glow),transparent 60%),radial-gradient(50rem 36rem at -10% 40%,var(--glow2),transparent 60%);background-attachment:fixed}
+a{color:inherit}:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;margin:0;line-height:1.1}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+header.top{position:sticky;top:0;z-index:5;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:.8rem;padding-bottom:.8rem;gap:1rem;flex-wrap:wrap}
+.logo{font:800 1.2rem Outfit,sans-serif;text-decoration:none;display:flex;align-items:center;gap:.6rem}
+.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--v),var(--c));display:grid;place-items:center;color:#fff;font-style:normal;font-size:.95rem}
+nav{display:flex;gap:1.3rem;font-weight:500;font-size:.95rem}nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:4.5rem 0 3rem}
+.hero h1{font-size:clamp(2.8rem,8vw,5rem);font-weight:800;letter-spacing:-.03em}
+.hero h1 span{background:linear-gradient(90deg,var(--v),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:1.2rem;color:var(--mute);max-width:36ch;margin:1.2rem 0 1.8rem}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:12px;font-weight:700;text-decoration:none;background:linear-gradient(135deg,var(--v),var(--c));color:#fff;box-shadow:0 10px 30px -10px var(--v)}
+.btn.o{background:none;color:var(--ink);border:1.5px solid var(--line);box-shadow:none;margin-left:.5rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.6rem}
+.tag{font-size:.88rem;padding:.3rem .8rem;border:1px solid var(--line);border-radius:99px;background:var(--bg2);color:var(--mute)}
+.art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 20px 40px var(--glow))}
+.float{animation:fl 6s ease-in-out infinite}.float.b{animation-delay:-2s}.float.c2{animation-delay:-4s}
+@keyframes fl{50%{transform:translateY(-12px)}}
+section{padding:3.5rem 0 0}
+h2{font-size:clamp(1.8rem,4vw,2.4rem);font-weight:800;margin-bottom:.5rem}
+.sub{color:var(--mute);margin:0 0 1.8rem;max-width:56ch}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:1.5rem}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:1.2rem}
+.about dl{margin:0;display:grid;gap:.9rem}.about dt{font:600 .85rem DM Sans;color:var(--mute)}.about dd{margin:0;font-weight:500}
+.sk h3{font-size:1.05rem;margin-bottom:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{padding:.4rem .85rem;border-radius:10px;background:var(--glow);border:1px solid var(--line);font-weight:500;font-size:.93rem}
+.proj{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.proj:hover{transform:translateY(-4px);border-color:var(--v)}
+.proj.feat{grid-column:1/-1;flex-direction:row}
+.pa{height:190px;background:linear-gradient(160deg,#141c3a,#0a0f1e);display:grid;place-items:center;padding:1rem;overflow:hidden}
+.feat .pa{flex:1 1 45%;height:auto;min-height:260px}
+.pb{padding:1.4rem;flex:1}
+.pb h3{font-size:1.35rem;margin-bottom:.4rem}.pb ul{margin:.8rem 0 0;padding-left:1.1rem;color:var(--mute);font-size:.97rem}
+.pb .chips{margin-top:.6rem}.pb .chip{font-size:.8rem;padding:.2rem .65rem}
+.lnk{display:inline-block;margin-top:1rem;font-weight:700;color:var(--v);text-decoration:none}.lnk:hover{text-decoration:underline}
+.win{width:88%;background:#0f1630;border:1px solid #2a3664;border-radius:10px;padding:.6rem;font-size:0;color:#fff}
+.win .bar{display:flex;gap:4px;margin-bottom:.5rem}.win .bar b{width:7px;height:7px;border-radius:50%;background:#3a4780}
+.win .l{height:7px;border-radius:4px;background:#2a3664;margin:6px 0}
+.win .o{height:16px;border-radius:6px;border:1px solid #3a4780;margin:5px 0;display:block}
+.win .o.on{background:linear-gradient(90deg,#8b6cff,#35d0e0);border-color:transparent}
+.win .row{display:flex;gap:6px}.win .row>*{flex:1}
+.win .p{display:inline-block;height:12px;width:46px;border-radius:99px;background:#ffb454;float:right}
+.win .im{height:42px;border-radius:6px;background:linear-gradient(135deg,#8b6cff,#35d0e0);margin:6px 0;opacity:.85}
+.tl{border-left:2px solid var(--line);margin-left:.4rem;padding-left:1.3rem}
+.tl h3{font-size:1.2rem}.tl p{margin:.2rem 0;color:var(--mute)}
+.cert{display:flex;gap:.7rem;align-items:flex-start;margin:.7rem 0}.cert::before{content:"";flex:none;width:10px;height:10px;margin-top:.5rem;border-radius:3px;transform:rotate(45deg);background:linear-gradient(135deg,var(--v),var(--c))}
+.contact{text-align:center;padding:2.5rem 1.5rem;background:linear-gradient(135deg,var(--glow),var(--glow2)),var(--bg2)}
+.contact a.big{font:800 clamp(1.1rem,3.5vw,1.8rem) Outfit,sans-serif;text-decoration:none;word-break:break-all;display:block;margin:.8rem 0 .4rem}
+footer{text-align:center;color:var(--mute);padding:2.5rem 0 2rem;font-size:.9rem}
+@media(max-width:800px){.hero,.about{grid-template-columns:1fr}.art{max-width:320px;margin:0 auto}.proj.feat{flex-direction:column}.feat .pa{min-height:200px}nav{gap:.9rem}.btn.o{margin:.5rem 0 0}}
+@media(prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}.proj{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="#top"><i>NH</i>Naineni Hasini</a>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div></header>
+
+<main class="wrap" id="top">
+<div class="hero">
+<div>
+<h1>Hi, I’m <span>Hasini</span>, a web developer in the making.</h1>
+<p>Computer Science student at SR University building responsive web apps and exploring cloud and AI.</p>
+<a class="btn" href="#projects">See my projects</a><a class="btn o" href="#contact">Contact me</a>
+<div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">HTML &amp; CSS</span><span class="tag">Unity</span></div>
+</div>
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 400 400" fill="none">
+<defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9b82ff"/><stop offset="1" stop-color="#35d0e0"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#35d0e0"/><stop offset="1" stop-color="#5b3df0"/></linearGradient>
+<linearGradient id="g3" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb454"/><stop offset="1" stop-color="#ff7a59"/></linearGradient></defs>
+<ellipse cx="200" cy="350" rx="150" ry="26" fill="#8b6cff" opacity=".18"/>
+<g class="float"><polygon points="200,40 262,150 238,340 162,340 138,150" fill="url(#g1)"/><polygon points="200,40 262,150 200,170" fill="#fff" opacity=".28"/><polygon points="200,40 138,150 200,170" fill="#fff" opacity=".1"/></g>
+<g class="float b"><polygon points="95,150 140,215 126,340 70,340 56,215" fill="url(#g2)" opacity=".92"/><polygon points="95,150 140,215 95,228" fill="#fff" opacity=".25"/></g>
+<g class="float c2"><polygon points="310,190 350,250 340,340 288,340 270,250" fill="url(#g3)" opacity=".95"/><polygon points="310,190 350,250 310,262" fill="#fff" opacity=".3"/></g>
+<circle cx="330" cy="90" r="4" fill="#35d0e0"/><circle cx="70" cy="80" r="3" fill="#ffb454"/><circle cx="360" cy="150" r="2.5" fill="#9b82ff"/>
+</svg></div>
+</div>
+
+<section id="about"><h2>About me</h2><p class="sub">A quick learner who enjoys turning ideas into clean, usable software.</p>
+<div class="about"><div class="card"><p style="margin:0">I’m a B.Tech student in Computer Science &amp; Engineering with a strong interest in web development, cloud computing and emerging technologies. I’ve built responsive web applications, and I’m growing my skills in AI/ML fundamentals and NLP. I communicate clearly, work well in teams, and I’m eager to contribute to innovative software projects and gain industry experience.</p></div>
+<div class="card"><dl><div><dt>Based in</dt><dd>Warangal, Telangana</dd></div><div><dt>Studying</dt><dd>B.Tech CSE, SR University (2023 – 2027)</dd></div><div><dt>Strengths</dt><dd>Problem solving, communication, teamwork, leadership, adaptability</dd></div></dl></div></div></section>
+
+<section id="skills"><h2>Skills</h2><p class="sub">The tools and concepts I work with.</p>
+<div class="grid3 sk">
+<div class="card"><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">JavaScript</span></div></div>
+<div class="card"><h3>Web &amp; database</h3><div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Front-end development</span><span class="chip">Oracle SQL</span></div></div>
+<div class="card"><h3>Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span></div></div>
+<div class="card" style="grid-column:1/-1"><h3>Core concepts</h3><div class="chips"><span class="chip">Cloud foundations</span><span class="chip">AI/ML fundamentals</span><span class="chip">NLP basics</span><span class="chip">Responsive design</span></div></div>
+</div></section>
+
+<section id="projects"><h2>Projects</h2><p class="sub">Things I’ve designed and built.</p>
+<div class="grid3">
+<article class="card proj feat">
+<div class="pb"><h3>Treasure Hunt: Lost Cave</h3>
+<div class="chips"><span class="chip">Unity</span><span class="chip">C#</span><span class="chip">Android &amp; PC</span></div>
+<ul><li>A 3D endless runner where an explorer races through an ancient cave, dodging traps and collecting lost treasure.</li><li>Five cave themes: crystal caverns, temple ruins, underground rivers, mine tunnels and treasure chambers.</li><li>Procedural track generation, obstacles, power-ups, save system and in-game UI.</li><li>Keyboard controls on PC and swipe controls on mobile.</li></ul>
+<a class="lnk" href="https://github.com/Hasini10G3/gmd-" rel="noopener">View on GitHub</a></div></article>
+
+<article class="card proj"><div class="pa" aria-hidden="true"><div class="win"><div class="bar"><b></b><b></b><b></b><span class="p"></span></div><div class="l" style="width:70%"></div><span class="o"></span><span class="o on"></span><span class="o"></span><div class="row"><span class="l"></span><span class="l"></span></div></div></div>
+<div class="pb"><h3>Online Examination Website</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+<ul><li>Responsive exam portal with a clean, intuitive interface.</li><li>Question navigation, answer validation and submission workflow.</li><li>Designed for a smooth, low-friction exam experience.</li></ul></div></article>
+
+<article class="card proj"><div class="pa" aria-hidden="true"><div class="win"><div class="bar"><b></b><b></b><b></b></div><div class="l" style="width:55%;height:10px"></div><div class="im"></div><div class="row"><span class="l"></span><span class="l"></span><span class="l"></span></div><div class="l" style="width:80%"></div></div></div>
+<div class="pb"><h3>Artifice &amp; Hatching Blog</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span></div>
+<ul><li>A modern blogging platform focused on readability and user experience.</li><li>Responsive layouts and structured content sections for accessibility.</li><li>Web design principles applied to navigation and visual presentation.</li></ul></div></article>
+</div></section>
+
+<section id="education"><h2>Education &amp; certifications</h2><p class="sub">Where I’m studying and what I’ve completed.</p>
+<div class="about"><div class="card"><div class="tl"><h3>B.Tech, Computer Science &amp; Engineering</h3><p>SR University, Warangal</p><p>2023 – 2027</p></div></div>
+<div class="card"><div class="cert">AWS Cloud Foundation</div><div class="cert">AWS Cloud Developing</div><div class="cert">Software Engineering, Infosys Springboard</div><div class="cert">Introduction to Artificial Intelligence</div><div class="cert">Complete Front-End Development Journey</div></div></div></section>
+
+<section id="contact"><div class="card contact"><h2>Let’s work together</h2><p class="sub" style="margin:0 auto">Open to projects and internships. Send me a message.</p>
+<a class="big" href="mailto:nainenihasinirao5@gmail.com">nainenihasinirao5@gmail.com</a><a href="tel:+919381150287" style="color:var(--mute);font-weight:500">+91 93811 50287</a>
+<div style="margin-top:1.4rem"><a class="btn" href="mailto:nainenihasinirao5@gmail.com">Email me</a></div></div></section>
+</main>
+<footer>© 2026 Naineni Hasini · Warangal, Telangana</footer>
+</body>
+</html>
